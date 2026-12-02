@@ -95,9 +95,14 @@
 }
 
 .presse-stat .stat-number {
-  font-size: clamp(2.25rem, 4.5vw, 3.25rem);
+  font-size: clamp(1.4rem, 2.6vw, 2.1rem);
   margin-bottom: 0.75rem;
-  white-space: nowrap;
+  line-height: 1.1;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 767px) {
+  .presse-stat .stat-number { font-size: 2rem; }
 }
 
 .presse-stat p:last-child {
