@@ -317,7 +317,8 @@
   }
 }
 
-/* Photos HD : boutons centrés dans chaque boîte */
-#photos .presse-media-actions {
+/* Photos HD et logos : boutons centrés dans chaque boîte */
+#photos .presse-media-actions,
+#logos .presse-media-actions {
   justify-content: center;
 }
