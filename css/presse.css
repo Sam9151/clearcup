@@ -305,3 +305,19 @@
   white-space: nowrap;
   border: 0;
 }
+
+/* ── Ajustements d'alignement ── */
+/* Chiffres clés : les textes descriptifs restent alignés sur la même ligne, quel que soit le nombre de lignes du chiffre */
+@media (min-width: 768px) {
+  .presse-stat .stat-number {
+    min-height: 2.2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Photos HD : boutons centrés dans chaque boîte */
+#photos .presse-media-actions {
+  justify-content: center;
+}
